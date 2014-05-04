@@ -63,6 +63,8 @@ The methods of the Operation class with return value examples.
            Returns data as a string. 
            Should return *size* bytes of data associated with the file *path* at position *offset*.'''
     return "Hello World" # note that getattr needs to set st_size to 11, so that cat reads 11 bytes
+    # or better yet use string slice: 
+    # return "Hello World!"[ offset : offset+size ]
 
 
 .. code-block:: python
